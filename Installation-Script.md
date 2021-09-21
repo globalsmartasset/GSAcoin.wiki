@@ -5,8 +5,7 @@
 
 
 2. Install GSA Wallet on Linux Link
-wget https://github.com/globalsmartasset/globalsmartasset/releases/download/5.0.0.1/Linux.zip
-
+wget https://github.com/globalsmartasset/GSAcoin/releases/download/5.0.0.1/Linux.zip
 
 3. Install unzip package
 apt install unzip -y
