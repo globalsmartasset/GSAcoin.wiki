@@ -1,16 +1,16 @@
 = Here Is Coin Installation Script =
 
 
-1. Linux Server Install Ubuntu & Centos
+1. Linux Server Install Ubuntu (18.04) & Centos
 
 
 2. Install GSA Wallet on Linux Link :
 wget https://github.com/globalsmartasset/GSAcoin/releases/download/5.0.0.1/Linux.zip
 
 3. Install unzip package :
-- apt install unzip -y
+apt install unzip -y
 or, 
-- yum install unzip -y
+yum install unzip -y
 
 
 4. Unzip File : 
@@ -30,9 +30,9 @@ rm -rf LIN*
 
 
 8. Configure File (globalsmartasset.conf)  : 
-- mkdir ~/.globalsmartasset
+mkdir ~/.globalsmartasset
 then, 
-- touch ~/.globalsmartasset/globalsmartasset.conf
+touch ~/.globalsmartasset/globalsmartasset.conf
 
 
 9.  Now Write file With Your Favorite  Editor **** 
@@ -68,7 +68,8 @@ addnode=45.79.212.140
 addnode=172.105.67.109
 
 
-10.  Now Run the daemon : 
+10. Run the daemon : 
 gsad -daemon
 
-11. gsa-cli getinfo
+11. Check info 
+gsa-cli getinfo
