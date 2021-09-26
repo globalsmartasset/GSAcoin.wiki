@@ -16,7 +16,7 @@
 
 8. Create directory : `mkdir ~/.globalsmartasset` then, `touch ~/.globalsmartasset/globalsmartasset.conf`
 
-9. Configure "globalsmartasset.conf" file (find "globalsmartasset" folder). Set rpcuser, rpcpassword and Addnode****
+9. Configure "globalsmartasset.conf" file (find "globalsmartasset" folder). [Set rpcuser, rpcpassword and Addnode]
 
 * rpcuser=******  
 * rpcpassword=**************
