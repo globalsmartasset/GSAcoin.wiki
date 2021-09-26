@@ -37,32 +37,35 @@ then,
 `rpcuser=******` 
 `rpcpassword=**************`
 
-* addnode=95.182.71.162	
-* addnode=147.182.210.23
-* addnode=147.182.232.240
-* addnode=147.182.228.5	
-* addnode=167.99.223.120	
-* addnode=147.182.208.180
-* addnode=104.238.185.199
-* addnode=149.28.152.252
-* addnode=172.105.16.13
-* addnode=63.210.148.28
-* addnode=85.159.208.239
-* addnode=155.138.196.140
-* addnode=66.42.80.247
-* addnode=45.79.103.202
-* addnode=45.76.117.60
 * addnode=139.180.203.94
-* addnode=78.141.212.192
-* addnode=23.92.16.34
-* addnode=217.69.11.2
-* addnode=78.141.202.48
 * addnode=139.180.218.229
-* addnode=91.73.42.126
-* addnode=91.73.121.184
-* addnode=195.201.104.229
-* addnode=45.79.212.140
-* addnode=172.105.67.109
+* addnode=78.141.212.192
+* addnode=78.141.212.192
+* addnode=217.69.11.2
+* addnode=45.76.117.60
+* addnode=78.141.202.48
+* addnode=66.42.80.247
+* addnode=23.239.22.254
+* addnode=74.207.231.98
+* addnode=96.126.107.66
+* addnode=45.33.121.253
+* addnode=159.65.244.155
+* addnode=137.184.20.107
+* addnode=143.198.50.82
+* addnode=144.126.220.159
+* addnode=107.155.116.238
+* addnode=107.155.108.42
+* addnode=107.155.108.109
+* addnode=23.227.167.35
+* addnode=23.227.167.217
+* addnode=23.92.65.68
+* addnode=23.92.65.142
+* addnode=23.92.65.200
+* addnode=23.92.65.238
+* addnode=104.251.211.21
+* addnode=104.237.1.215
+* addnode=104.237.1.221
+
 
 
 10. Run the daemon : 
