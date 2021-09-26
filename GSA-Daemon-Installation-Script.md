@@ -26,13 +26,13 @@ or,
 `rm -rf LIN*`
 
 
-8. Configure File (globalsmartasset.conf)  : 
+8. Create directory  : 
 ` mkdir ~/.globalsmartasset `
 then, 
 `touch ~/.globalsmartasset/globalsmartasset.conf`
 
 
-9.  Now Write file With Your Favorite  Editor **** 
+9.  Configure "globalsmartasset.conf" file (find "globalsmartasset" folder). [Set rpcuser, rpcpassword and Addnode]
 
 `rpcuser=******` 
 `rpcpassword=**************`
