@@ -1,5 +1,5 @@
 **Installation Instruction for For Ubuntu 18.4 or higher. (Min 4GB RAM is recommended)**
-
+==========================================================================================
 1. Connect your VPS with [SmarTTY](https://sysprogs.com/SmarTTY/) or [PuTTY](https://www.putty.org/) or Other SSH client
 
 2. Install GSA Wallet (Linux Link) :
@@ -78,6 +78,8 @@ then,
 
 
 **Installation Instruction for For Ubuntu 20 or higher.**
+==========================================================================================
+
 
 Step 1 : Download updated Wallet GSA 5.1.0.1:
 `git clone https://www.github.com/globalsmartasset/GSAcoin GSA`
@@ -133,3 +135,4 @@ Step 6. Check info `gsa-cli getinfo`
 
 
 **For updating your current wallet version, please follow these instructions.** [Update to 5.1.0.1 (Release 29 Dec 2023)](https://github.com/globalsmartasset/GSAcoin/wiki/GSA-5.1.0.1-%E2%80%90-Wallet-update)
+==========================================================================================
