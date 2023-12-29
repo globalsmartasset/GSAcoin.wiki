@@ -1,5 +1,6 @@
 **Get a Linux Server Install Ubuntu (18.04) or  Centos VPS (Min 4GB RAM is recommended)  **
-*** For Ubuntu version 20 or higher, building from source is required. Skip steps 2 to 7 and continue with the installation process. 
+
+**For Ubuntu version 20 or higher, building from source is required. Skip steps 2 to 7 and continue with the installation process. **
 
 1. Connect your VPS with [SmarTTY](https://sysprogs.com/SmarTTY/) or [PuTTY](https://www.putty.org/) or Other SSH client
 
