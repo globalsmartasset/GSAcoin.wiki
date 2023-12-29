@@ -1,4 +1,3 @@
-**Get a Linux Server Install Ubuntu (18.04) or Centos VPS (Min 4GB RAM is recommended) **
 
 Step 1. Connect your Existing GSA Core Wallet VPS with [SmarTTY](https://sysprogs.com/SmarTTY/) or [PuTTY](https://www.putty.org/) or Other SSH client
 
