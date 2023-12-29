@@ -134,5 +134,5 @@ Step 6. Check info `gsa-cli getinfo`
 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
 
 
-**Version Update** [Update to 5.1.0.1 (Release 29 Dec 2023)](https://github.com/globalsmartasset/GSAcoin/wiki/GSA-5.1.0.1-%E2%80%90-Wallet-update)
+**Version Update** [to 5.1.0.1](https://github.com/globalsmartasset/GSAcoin/wiki/GSA-5.1.0.1-%E2%80%90-Wallet-update)
 ==========================================================================================
