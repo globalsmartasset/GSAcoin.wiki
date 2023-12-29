@@ -2,7 +2,7 @@
 1. Connect your VPS with [SmarTTY](https://sysprogs.com/SmarTTY/) or [PuTTY](https://www.putty.org/) or Other SSH client
 
 2. Install GSA Wallet (Linux Link) :
-` wget https://github.com/globalsmartasset/GSAcoin/releases/download/5.0.0.1/Linux.zip `
+` wget https://github.com/globalsmartasset/GSAcoin/releases/download/5.1.0.1/Linux.zip `
 
 3. Install unzip package :
 `apt install unzip -y`
