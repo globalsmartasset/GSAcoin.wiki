@@ -82,7 +82,7 @@ Step 2 : Github download : command
 
 Step 3 : Install From Source & install : command
 
-`cd GSA &&  build_linux.sh`
+`cd GSA && sh build_linux.sh`
 
 Step 4 ,5,6,7 : Ignore or remove github download folder
 
