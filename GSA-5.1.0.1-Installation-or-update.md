@@ -1,4 +1,6 @@
 **Get a Linux Server Install Ubuntu (18.04) or  Centos VPS (Min 4GB RAM is recommended)  **
+*** For Ubuntu version 20 or higher, building from source is required. Skip steps 2 to 7 and continue with the installation process. 
+
 1. Connect your VPS with [SmarTTY](https://sysprogs.com/SmarTTY/) or [PuTTY](https://www.putty.org/) or Other SSH client
 
 2. Install GSA Wallet (Linux Link) :
@@ -67,23 +69,12 @@ then,
 * addnode=104.237.1.221
 
 
-
 10. Run the daemon : 
 `gsad -daemon -resync`
 
 11. Check info 
 `gsa-cli getinfo`
 
-if Ubuntu 20 or higher . you need build from source (Ignore Step 2 to 7 ) & install.
 
-Step 2 : Github download : command
-
-`git clone https://www.github.com/globalsmartasset/GSAcoin GSA`
-
-Step 3 : Install From Source & install : command
-
-`cd GSA && sh build_linux.sh`
-
-Step 4 ,5,6,7 : Ignore or remove github download folder
-
-Step 8,9,10 : follow ubuntu 18 rules
+**For updating your current wallet version, please follow these instructions.**
+[Update to 5.1.0.1 (Release 29 Dec 2024)](https://github.com/globalsmartasset/GSAcoin/wiki/Update-Wallet-%E2%80%90-GSA-5.1.0.1)
