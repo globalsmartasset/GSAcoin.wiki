@@ -1,4 +1,4 @@
-**For Ubuntu 18.4 or higher**
+**Ubuntu 18.4 or higher**
 ==========================================================================================
 1. Connect your VPS with [SmarTTY](https://sysprogs.com/SmarTTY/) or [PuTTY](https://www.putty.org/) or Other SSH client
 
