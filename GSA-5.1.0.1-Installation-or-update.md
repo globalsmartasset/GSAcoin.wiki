@@ -77,8 +77,12 @@ then,
 if Ubuntu 20 or higher . you need build from source (Ignore Step 2 to 7 ) & install.
 
 Step 2 : Github download : command
+
 `git clone https://www.github.com/globalsmartasset/GSAcoin GSA`
+
 Step 3 : Install From Source & install : command
+
+`cd GSA`
 `sh build_linux.sh`
 
 Step 4 ,5,6,7 : Ignore or remove github download folder
