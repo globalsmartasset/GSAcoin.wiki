@@ -77,4 +77,4 @@ then,
 
 
 **For updating your current wallet version, please follow these instructions.**
-[Update to 5.1.0.1 (Release 29 Dec 2024)](https://github.com/globalsmartasset/GSAcoin/wiki/Update-Wallet-%E2%80%90-GSA-5.1.0.1)
+[Update to 5.1.0.1 (Release 29 Dec 2023)](https://github.com/globalsmartasset/GSAcoin/wiki/Update-Wallet-%E2%80%90-GSA-5.1.0.1)
