@@ -3,11 +3,11 @@ Step 1. Connect your Existing GSA Core Wallet VPS with [SmarTTY](https://sysprog
 
 Step 2. Stop Wallet : `gsa-cli stop`
 
-Step 3 : Download GSA 5.1.0.1 : command
+Step 3 : Download GSA 5.1.0.1 : 
 
 `git clone https://www.github.com/globalsmartasset/GSAcoin GSA`
 
-Step 4 : Install From Source & install : command
+Step 4 : Install From Source & install : 
 
 `cd GSA && sh build_linux.sh`
 
